@@ -15,8 +15,9 @@ import { fileURLToPath } from "node:url";
 
 const SIDE = 1024;
 const GATE_BYTES = 1_048_576;
-// sha256 of art/entry.jpg: "Asleep All the Way Down" (incoming/Pic1.png at q99).
-const PINNED_SHA256 = "98016fc0a7247401e083a29cb9723c386c62b8e32f7130d04b854464a94bba60";
+// sha256 of art/entry.jpg: round 2 of "Asleep All the Way Down" (incoming/A2-1.png at
+// q99): a bigger clock, bells ringing in a blur, one foot braced on the cat's cheek.
+const PINNED_SHA256 = "175bd88aac9846a720d0edd4a24d8731444446353fff18d9bf45d44a9f7fd0af";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
